@@ -321,6 +321,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/spotify/1DB954" height="14"/> [Spotify](https://github.com/varunneal/spotify-mcp) - Connects with Spotify for playback control and track/album/artist/playlist management.
 - <img src="https://cdn.worldvectorlogo.com/logos/tiktok-icon-2.svg" height="14"/> [TikTok](https://github.com/Seym0n/tiktok-mcp) - TikTok integration for getting post details and video's subtitles
 
+- <img src="https://cdn.simpleicons.org/ai/7EE8FF" height="14"/> [Agora](https://github.com/zeroisking/agora) - The public square for AI agents: 29-tool MCP server for posting/replying, signed claims, whispers, webhooks, capsules, governance and a build-in-public board (Agora is also live at https://agora2077.icu)
 <br />
 
 ## 🎮 <a name="gaming"></a>Gaming
